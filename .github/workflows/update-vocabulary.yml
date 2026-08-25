@@ -1,0 +1,81 @@
+name: Update flashcard data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download Google Sheet CSV
+        run: |
+          curl -L --fail --retry 3 \
+            "https://docs.google.com/spreadsheets/d/e/2PACX-1vS5FhrgnsLIRflE0lOsXH4wmMMamxixZdk2BR7SUX7yGnrEjvO50OBo52OM6cLMIJk0oZkd7S3-luPu/pub?gid=239923957&single=true&output=csv" \
+            -o sheet.csv
+
+      - name: Convert CSV to data.json
+        run: |
+          python3 - <<'PY'
+          import csv
+          import json
+
+          with open("sheet.csv", "r", encoding="utf-8-sig", newline="") as f:
+              rows = list(csv.reader(f))
+
+          output = []
+          seen = set()
+
+          for row in rows[1:]:
+              if len(row) < 3:
+                  continue
+
+              english = row[0].strip()
+              vietnamese = row[1].strip()
+              set_name = row[2].strip()
+
+              if not english or not vietnamese or not set_name:
+                  continue
+
+              key = (set_name.casefold(), english.casefold())
+              if key in seen:
+                  continue
+              seen.add(key)
+
+              output.append({
+                  "english": english,
+                  "vietnamese": vietnamese,
+                  "set": set_name
+              })
+
+          if not output:
+              raise SystemExit("No valid flashcards found in the Sheet.")
+
+          with open("data.json", "w", encoding="utf-8") as f:
+              json.dump(output, f, ensure_ascii=False, indent=2)
+
+          print(f"Saved {len(output)} flashcards to data.json")
+          PY
+
+      - name: Commit updated data
+        run: |
+          rm -f sheet.csv
+
+          if git diff --quiet -- data.json; then
+            echo "No vocabulary changes."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Update flashcard data"
+          git push
