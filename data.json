@@ -3,5 +3,445 @@
     "english": "nocturnal (adj) /nɒkˈtɜːnəl/",
     "vietnamese": "về đêm, hoạt động ban đêm",
     "set": "Set 1"
+  },
+  {
+    "english": "ancestry (n) /ˈænsestri/",
+    "vietnamese": "tổ tiên, dòng dõi",
+    "set": "Set 1"
+  },
+  {
+    "english": "scrap (v) /skræp/",
+    "vietnamese": "vật lộn, đấu tranh để tồn tại",
+    "set": "Set 1"
+  },
+  {
+    "english": "emerge (v) /ɪˈmɜːdʒ/",
+    "vietnamese": "xuất hiện, hiện ra",
+    "set": "Set 1"
+  },
+  {
+    "english": "substantial (adj) /səbˈstænʃəl/",
+    "vietnamese": "đáng kể, lớn",
+    "set": "Set 1"
+  },
+  {
+    "english": "obstructed (adj) /əbˈstrʌktɪd/",
+    "vietnamese": "bị cản trở, bị chặn",
+    "set": "Set 1"
+  },
+  {
+    "english": "scatter (v) /ˈskætə/",
+    "vietnamese": "phân tán, rải ra",
+    "set": "Set 1"
+  },
+  {
+    "english": "manoeuvre (v) /məˈnuːvə/",
+    "vietnamese": "di chuyển, điều động",
+    "set": "Set 1"
+  },
+  {
+    "english": "prohibitive (adj) /prəˈhɪbɪtɪv/",
+    "vietnamese": "quá mức, quá cao",
+    "set": "Set 1"
+  },
+  {
+    "english": "pinprick (n) /ˈpɪnprɪk/",
+    "vietnamese": "chấm rất nhỏ, chấm sáng nhỏ",
+    "set": "Set 1"
+  },
+  {
+    "english": "expose (v) /ɪkˈspəʊz/",
+    "vietnamese": "làm lộ ra, cho tiếp xúc",
+    "set": "Set 1"
+  },
+  {
+    "english": "bounce (v) /baʊns/",
+    "vietnamese": "nảy lại, phản xạ",
+    "set": "Set 1"
+  },
+  {
+    "english": "immensely (adv) /ɪˈmensli/",
+    "vietnamese": "vô cùng, rất nhiều",
+    "set": "Set 1"
+  },
+  {
+    "english": "illuminate (v) /ɪˈluːmɪneɪt/",
+    "vietnamese": "chiếu sáng, làm sáng",
+    "set": "Set 1"
+  },
+  {
+    "english": "uncanny (adj) /ʌnˈkæni/",
+    "vietnamese": "kỳ lạ, bí hiểm",
+    "set": "Set 1"
+  },
+  {
+    "english": "phantom (adj) /ˈfæntəm/",
+    "vietnamese": "ảo, ma quái",
+    "set": "Set 1"
+  },
+  {
+    "english": "submarine (n) /ˌsʌbməˈriːn/",
+    "vietnamese": "tàu ngầm",
+    "set": "Set 1"
+  },
+  {
+    "english": "strike (v) /straɪk/",
+    "vietnamese": "gây ấn tượng, làm ngạc nhiên",
+    "set": "Set 1"
+  },
+  {
+    "english": "zoologist (n) /zuˈɒlədʒɪst/",
+    "vietnamese": "nhà động vật học",
+    "set": "Set 1"
+  },
+  {
+    "english": "entwine (v) /ɪnˈtwaɪn/",
+    "vietnamese": "quấn vào nhau, gắn liền",
+    "set": "Set 1"
+  },
+  {
+    "english": "civilisation (n) /ˌsɪvəlaɪˈzeɪʃən/",
+    "vietnamese": "nền văn minh",
+    "set": "Set 1"
+  },
+  {
+    "english": "sophisticated (adj) /səˈfɪstɪkeɪtɪd/",
+    "vietnamese": "phức tạp, tinh vi",
+    "set": "Set 1"
+  },
+  {
+    "english": "aqueduct (n) /ˈækwɪdʌkt/",
+    "vietnamese": "cống dẫn nước, cầu dẫn nước",
+    "set": "Set 1"
+  },
+  {
+    "english": "innovative (adj) /ˈɪnəvətɪv/",
+    "vietnamese": "sáng tạo, đổi mới",
+    "set": "Set 1"
+  },
+  {
+    "english": "unprecedented (adj) /ʌnˈpresɪdentɪd/",
+    "vietnamese": "chưa từng có, chưa có tiền lệ",
+    "set": "Set 1"
+  },
+  {
+    "english": "monumental (adj) /ˌmɒnjəˈmentəl/",
+    "vietnamese": "kỳ vĩ, to lớn",
+    "set": "Set 1"
+  },
+  {
+    "english": "irrigation (n) /ˌɪrɪˈɡeɪʃən/",
+    "vietnamese": "sự tưới tiêu, thủy lợi",
+    "set": "Set 1"
+  },
+  {
+    "english": "inferior (adj) /ɪnˈfɪəriə/",
+    "vietnamese": "kém hơn, thấp hơn",
+    "set": "Set 1"
+  },
+  {
+    "english": "reiterate (v) /riˈɪtəreɪt/",
+    "vietnamese": "nhắc lại, lặp lại",
+    "set": "Set 1"
+  },
+  {
+    "english": "jeopardise (v) /ˈdʒepədaɪz/",
+    "vietnamese": "đe dọa, gây nguy hiểm",
+    "set": "Set 1"
+  },
+  {
+    "english": "compensation (n) /ˌkɒmpenˈseɪʃən/",
+    "vietnamese": "sự bồi thường, đền bù",
+    "set": "Set 1"
+  },
+  {
+    "english": "reservoir (n) /ˈrezəvwɑː/",
+    "vietnamese": "hồ chứa, bể chứa",
+    "set": "Set 1"
+  },
+  {
+    "english": "withdrawal (n) /wɪðˈdrɔːəl/",
+    "vietnamese": "sự rút ra, sự rút nước",
+    "set": "Set 1"
+  },
+  {
+    "english": "replenish (v) /rɪˈplenɪʃ/",
+    "vietnamese": "bổ sung, làm đầy lại",
+    "set": "Set 1"
+  },
+  {
+    "english": "dispute (n) /ˈdɪspjuːt/",
+    "vietnamese": "tranh chấp, bất đồng",
+    "set": "Set 1"
+  },
+  {
+    "english": "millennium (n) /mɪˈleniəm/",
+    "vietnamese": "thiên niên kỷ",
+    "set": "Set 1"
+  },
+  {
+    "english": "universally (adv) /ˌjuːnɪˈvɜːsəli/",
+    "vietnamese": "rộng rãi, phổ biến khắp nơi",
+    "set": "Set 1"
+  },
+  {
+    "english": "diminish (v) /dɪˈmɪnɪʃ/",
+    "vietnamese": "giảm bớt, thu nhỏ",
+    "set": "Set 1"
+  },
+  {
+    "english": "quadruple (v) /ˈkwɒdrʊpəl/",
+    "vietnamese": "tăng gấp bốn",
+    "set": "Set 1"
+  },
+  {
+    "english": "accountability (n) /əˌkaʊntəˈbɪləti/",
+    "vietnamese": "trách nhiệm, trách nhiệm giải trình",
+    "set": "Set 1"
+  },
+  {
+    "english": "tenfold (adv) /ˈtenfəʊld/",
+    "vietnamese": "gấp mười lần",
+    "set": "Set 1"
+  },
+  {
+    "english": "radical (adj) /ˈrædɪkəl/",
+    "vietnamese": "triệt để, căn bản",
+    "set": "Set 1"
+  },
+  {
+    "english": "peripherally (adv) /pəˈrɪfərəli/",
+    "vietnamese": "ở bên lề, ngoại vi",
+    "set": "Set 1"
+  },
+  {
+    "english": "typeface (n) /ˈtaɪpfeɪs/",
+    "vietnamese": "kiểu chữ, dạng chữ",
+    "set": "Set 1"
+  },
+  {
+    "english": "auditorium (n) /ˌɔːdɪˈtɔːriəm/",
+    "vietnamese": "thính phòng, hội trường",
+    "set": "Set 1"
+  },
+  {
+    "english": "elusive (adj) /iˈluːsɪv/",
+    "vietnamese": "khó nắm bắt, khó tìm",
+    "set": "Set 2"
+  },
+  {
+    "english": "hypnosis (n) /hɪpˈnəʊsɪs/",
+    "vietnamese": "thôi miên",
+    "set": "Set 2"
+  },
+  {
+    "english": "phenomenon (n) /fəˈnɒmɪnən/",
+    "vietnamese": "hiện tượng",
+    "set": "Set 2"
+  },
+  {
+    "english": "counterproductive (adj) /ˌkaʊntəprəˈdʌktɪv/",
+    "vietnamese": "phản tác dụng",
+    "set": "Set 2"
+  },
+  {
+    "english": "peripheral (adj) /pəˈrɪfərəl/",
+    "vietnamese": "bên lề, ngoại vi",
+    "set": "Set 2"
+  },
+  {
+    "english": "illustration (n) /ˌɪləˈstreɪʃən/",
+    "vietnamese": "minh họa, hình minh họa",
+    "set": "Set 2"
+  },
+  {
+    "english": "solemnly (adv) /ˈsɒləmli/",
+    "vietnamese": "một cách trang trọng, nghiêm túc",
+    "set": "Set 2"
+  },
+  {
+    "english": "preliminary (adj) /prɪˈlɪmɪnəri/",
+    "vietnamese": "sơ bộ, ban đầu",
+    "set": "Set 2"
+  },
+  {
+    "english": "stimulate (v) /ˈstɪmjəleɪt/",
+    "vietnamese": "kích thích, thúc đẩy",
+    "set": "Set 2"
+  },
+  {
+    "english": "dramatisation (n) /ˌdræmətaɪˈzeɪʃən/",
+    "vietnamese": "sự diễn kịch, chuyển thể thành kịch",
+    "set": "Set 2"
+  },
+  {
+    "english": "assisting (v) /əˈsɪstɪŋ/",
+    "vietnamese": "hỗ trợ, giúp đỡ",
+    "set": "Set 2"
+  },
+  {
+    "english": "accomplished (adj) /əˈkʌmplɪʃt/",
+    "vietnamese": "hoàn thành, đạt được",
+    "set": "Set 2"
+  },
+  {
+    "english": "paraconsciously (adv) /ˌpærəkənˈʃəsli/",
+    "vietnamese": "ở mức cận ý thức, tiềm thức",
+    "set": "Set 2"
+  },
+  {
+    "english": "conventional (adj) /kənˈvenʃənəl/",
+    "vietnamese": "thông thường, truyền thống",
+    "set": "Set 2"
+  },
+  {
+    "english": "ceremony (n) /ˈserəməni/",
+    "vietnamese": "nghi lễ, buổi lễ",
+    "set": "Set 2"
+  },
+  {
+    "english": "ritual (n) /ˈrɪtʃuəl/",
+    "vietnamese": "nghi lễ, nghi thức",
+    "set": "Set 2"
+  },
+  {
+    "english": "placebo (n) /pləˈsiːbəʊ/",
+    "vietnamese": "giả dược",
+    "set": "Set 2"
+  },
+  {
+    "english": "dispense (v) /dɪˈspens/",
+    "vietnamese": "phân phát, cấp phát",
+    "set": "Set 2"
+  },
+  {
+    "english": "autocratic (adj) /ˌɔːtəˈkrætɪk/",
+    "vietnamese": "chuyên chế, độc đoán",
+    "set": "Set 2"
+  },
+  {
+    "english": "precisely (adv) /prɪˈsaɪsli/",
+    "vietnamese": "chính xác, đúng đắn",
+    "set": "Set 2"
+  },
+  {
+    "english": "categoric (adj) /ˌkætəˈɡɒrɪk/",
+    "vietnamese": "dứt khoát, tuyệt đối",
+    "set": "Set 2"
+  },
+  {
+    "english": "notoriety (n) /ˌnəʊtəˈraɪəti/",
+    "vietnamese": "tiếng tăm, tai tiếng",
+    "set": "Set 2"
+  },
+  {
+    "english": "mediocre (adj) /ˌmiːdiˈəʊkə/",
+    "vietnamese": "tầm thường, trung bình",
+    "set": "Set 2"
+  },
+  {
+    "english": "inadequate (adj) /ɪnˈædɪkwət/",
+    "vietnamese": "không đủ, không thỏa đáng",
+    "set": "Set 2"
+  },
+  {
+    "english": "appropriate (adj) /əˈprəʊpriət/",
+    "vietnamese": "phù hợp, thích hợp",
+    "set": "Set 2"
+  },
+  {
+    "english": "flimsiest (adj) /ˈflɪmziɪst/",
+    "vietnamese": "yếu ớt nhất, mỏng manh nhất",
+    "set": "Set 2"
+  },
+  {
+    "english": "disastrous (adj) /dɪˈzɑːstrəs/",
+    "vietnamese": "thảm khốc, tai hại",
+    "set": "Set 2"
+  },
+  {
+    "english": "flatten (v) /ˈflætən/",
+    "vietnamese": "làm phẳng, san bằng",
+    "set": "Set 2"
+  },
+  {
+    "english": "storey (n) /ˈstɔːri/",
+    "vietnamese": "tầng, tầng lầu",
+    "set": "Set 2"
+  },
+  {
+    "english": "unscathed (adj) /ʌnˈskeɪðd/",
+    "vietnamese": "không bị tổn hại",
+    "set": "Set 2"
+  },
+  {
+    "english": "slender (adj) /ˈslendə/",
+    "vietnamese": "mảnh mai, thanh mảnh",
+    "set": "Set 2"
+  },
+  {
+    "english": "concrete (n) /ˈkɒŋkriːt/",
+    "vietnamese": "bê tông",
+    "set": "Set 2"
+  },
+  {
+    "english": "dampen (v) /ˈdæmpən/",
+    "vietnamese": "làm giảm, làm yếu đi",
+    "set": "Set 2"
+  },
+  {
+    "english": "masterpiece (n) /ˈmɑːstəpiːs/",
+    "vietnamese": "kiệt tác",
+    "set": "Set 2"
+  },
+  {
+    "english": "peg (n) /peɡ/",
+    "vietnamese": "chốt, cọc nhỏ",
+    "set": "Set 2"
+  },
+  {
+    "english": "majestic (adj) /məˈdʒestɪk/",
+    "vietnamese": "hùng vĩ, uy nghi",
+    "set": "Set 2"
+  },
+  {
+    "english": "hesitation (n) /ˌhezɪˈteɪʃən/",
+    "vietnamese": "sự ngần ngại, do dự",
+    "set": "Set 2"
+  },
+  {
+    "english": "carpenter (n) /ˈkɑːpɪntə/",
+    "vietnamese": "thợ mộc",
+    "set": "Set 2"
+  },
+  {
+    "english": "sway (v) /sweɪ/",
+    "vietnamese": "lắc lư, đung đưa",
+    "set": "Set 2"
+  },
+  {
+    "english": "watchtower (n) /ˈwɒtʃtaʊə/",
+    "vietnamese": "tháp canh, vọng gác",
+    "set": "Set 2"
+  },
+  {
+    "english": "dispense with (v) /dɪˈspens wɪð/",
+    "vietnamese": "bỏ đi, không cần đến",
+    "set": "Set 2"
+  },
+  {
+    "english": "eave (n) /iːv/",
+    "vietnamese": "hiên mái, mép mái",
+    "set": "Set 2"
+  },
+  {
+    "english": "gush (v) /ɡʌʃ/",
+    "vietnamese": "tuôn mạnh, chảy ào ra",
+    "set": "Set 2"
+  },
+  {
+    "english": "porcelain (n) /ˈpɔːsəlɪn/",
+    "vietnamese": "sứ, đồ sứ",
+    "set": "Set 2"
   }
 ]
